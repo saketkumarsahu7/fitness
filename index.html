@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitness Exercise & Height Increase - Athletic Training Program</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>💪 FitGrow</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#nutrition" class="nav-link">Nutrition</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Transform Your Body & Increase Your Height</h1>
+            <p>Complete 7-day athletic training program designed to build strength, improve fitness, and enhance your natural height potential through targeted exercises.</p>
+            <button class="btn btn--primary btn--lg" onclick="showWorkoutPlan()">Start Your Journey</button>
+        </div>
+        <div class="hero-stats">
+            <div class="stat-item">
+                <h3>7</h3>
+                <p>Day Program</p>
+            </div>
+            <div class="stat-item">
+                <h3>30+</h3>
+                <p>Exercises</p>
+            </div>
+            <div class="stat-item">
+                <h3>100%</h3>
+                <p>Results</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Workout Plan Navigation -->
+    <section id="workout-nav" class="workout-nav hidden">
+        <div class="container">
+            <h2>Your 7-Day Athletic Training Program</h2>
+            <div class="day-buttons">
+                <button class="day-btn active" data-day="1">Day 1<br><span>Chest & Biceps</span></button>
+                <button class="day-btn" data-day="2">Day 2<br><span>Back & Shoulders</span></button>
+                <button class="day-btn" data-day="3">Day 3<br><span>Legs & Arms</span></button>
+                <button class="day-btn" data-day="4">Day 4<br><span>Active Recovery</span></button>
+                <button class="day-btn" data-day="5">Day 5<br><span>Full Body</span></button>
+                <button class="day-btn" data-day="6">Day 6<br><span>Height Increase</span></button>
+                <button class="day-btn" data-day="7">Day 7<br><span>Rest Day</span></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Workout Content -->
+    <section id="workout-content" class="workout-content hidden">
+        <div class="container">
+            <div class="workout-header">
+                <h2 id="workout-title">Day 1 - Chest & Biceps</h2>
+                <p class="motivational-quote">"The body achieves what the mind believes"</p>
+                <div class="workout-controls">
+                    <button class="btn btn--secondary" id="prev-day">← Previous</button>
+                    <button class="btn btn--secondary" id="next-day">Next →</button>
+                </div>
+            </div>
+
+            <div class="workout-main">
+                <div class="exercise-list">
+                    <h3>Today's Exercises</h3>
+                    <div id="exercises-container">
+                        <!-- Exercise cards will be dynamically inserted here -->
+                    </div>
+                </div>
+
+                <div class="workout-video">
+                    <h3>Instructional Video</h3>
+                    <div class="video-container" id="video-container">
+                        <iframe id="workout-video" width="100%" height="315" src="" frameborder="0" allowfullscreen></iframe>
+                    </div>
+                    <div class="workout-tips">
+                        <h4>💡 Pro Tips:</h4>
+                        <ul id="tips-list">
+                            <li>Warm up for 5-10 minutes before starting</li>
+                            <li>Focus on proper form over speed</li>
+                            <li>Stay hydrated throughout your workout</li>
+                            <li>Rest 60 seconds between sets</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Timer Section -->
+            <div class="timer-section">
+                <h3>Rest Timer</h3>
+                <div class="timer-display">
+                    <span id="timer-minutes">01</span>:<span id="timer-seconds">00</span>
+                </div>
+                <div class="timer-controls">
+                    <button class="btn btn--primary" id="start-timer">Start Timer</button>
+                    <button class="btn btn--secondary" id="reset-timer">Reset</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2>About Our Program</h2>
+            <div class="about-grid">
+                <div class="about-card">
+                    <h3>🏋️ Strength Training</h3>
+                    <p>Build lean muscle mass with targeted exercises for all major muscle groups. Our program focuses on compound movements and progressive overload.</p>
+                </div>
+                <div class="about-card">
+                    <h3>📏 Height Enhancement</h3>
+                    <p>Specialized stretching and yoga exercises designed to improve posture, decompress the spine, and maximize your natural height potential.</p>
+                </div>
+                <div class="about-card">
+                    <h3>⚡ Athletic Performance</h3>
+                    <p>Improve your overall athletic performance with functional movements, cardio conditioning, and flexibility training.</p>
+                </div>
+                <div class="about-card">
+                    <h3>🧘 Recovery & Wellness</h3>
+                    <p>Proper recovery is essential for growth. Our program includes active recovery days, stretching routines, and wellness tips.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nutrition Section -->
+    <section id="nutrition" class="nutrition-section">
+        <div class="container">
+            <h2>Nutrition Guidelines</h2>
+            <div class="nutrition-grid">
+                <div class="nutrition-card">
+                    <h3>🥗 For Muscle Growth</h3>
+                    <ul>
+                        <li>Eat protein within 30 minutes after workout</li>
+                        <li>Include lean meats, fish, eggs, and legumes</li>
+                        <li>Aim for 1.6-2.2g protein per kg body weight</li>
+                        <li>Don't skip carbohydrates for energy</li>
+                    </ul>
+                </div>
+                <div class="nutrition-card">
+                    <h3>📏 For Height Growth</h3>
+                    <ul>
+                        <li>Calcium-rich foods (dairy, leafy greens)</li>
+                        <li>Vitamin D for bone health</li>
+                        <li>Zinc (nuts, seeds, meat)</li>
+                        <li>Get 8+ hours of quality sleep</li>
+                    </ul>
+                </div>
+                <div class="nutrition-card">
+                    <h3>💧 Hydration</h3>
+                    <ul>
+                        <li>Drink 8-10 glasses of water daily</li>
+                        <li>Extra water during workouts</li>
+                        <li>Limit sugary drinks</li>
+                        <li>Green tea for antioxidants</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2>Contact & Support</h2>
+            <div class="contact-content">
+                <p>Questions about your fitness journey? Need personalized advice? We're here to help!</p>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h4>📧 Email Support</h4>
+                        <p>support@fitgrow.com</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>💬 Community</h4>
+                        <p>Join our fitness community for motivation and tips</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>📱 Track Progress</h4>
+                        <p>Use our built-in progress tracking features</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Progress Modal -->
+    <div class="modal hidden" id="progress-modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h3>Your Progress</h3>
+            <div id="progress-content">
+                <!-- Progress content will be dynamically generated -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 FitGrow - Transform Your Body & Reach New Heights</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
